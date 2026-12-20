@@ -1,3 +1,7 @@
+# Dolly ROS 2 Robot Simulation
+
+A modified Dolly robot project with custom geometry, URDF/SDF descriptions, and ROS 2 packages for simulation, following, and navigation.
+
 [![Build Status](https://travis-ci.org/chapulina/dolly.svg?branch=master)](https://travis-ci.org/chapulina/dolly)
 # Important 
 
